@@ -70,36 +70,64 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "category": {
-    "id": "1234567890",
-    "name": "string",
-    "slug": "string",
-    "url": "https://example.com/...",
-    "banner": "https://example.com/...",
-    "description": "string",
+    "id": "8",
+    "name": "Grand Theft Auto V (GTA)",
+    "slug": "grand-theft-auto-v",
+    "url": "https://kick.com/category/grand-theft-auto-v",
+    "banner": "https://files.kick.com/images/subcategories/8/banner/conversion/dfc3bcf9-6dd1-4f88-bdac-066f17b7d14d-banner.webp",
+    "description": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
     "tags": [
-      "string"
+      "Shooter",
+      "Action",
+      "Open World"
     ],
-    "followers_count": 0
+    "followers_count": 5143138
   },
-  "scraped_at": "2026-01-01T12:00:00Z",
-  "live_streams_count": 0,
-  "total_viewers": 0,
+  "scraped_at": "2026-12-15T13:09:07.335816+00:00",
+  "live_streams_count": 24,
+  "total_viewers": 84672,
   "streams": [
     {
-      "rank": 0,
-      "stream_id": "1234567890",
-      "title": "string",
-      "username": "string",
-      "broadcaster_name": "string",
-      "viewers": 0,
-      "started_at": "2026-01-01T12:00:00Z",
-      "language": "string",
-      "tags": [
-        "string"
-      ],
-      "stream_url": "https://example.com/...",
-      "thumbnail": "https://example.com/...",
-      "profile_photo": "https://example.com/..."
+      "rank": 1,
+      "stream_id": "01a276de-9b70-7019-8f7e-69333a7172b4",
+      "title": "خرطوم العريس لايف",
+      "username": "3mr",
+      "broadcaster_name": "3mr",
+      "viewers": 19647,
+      "started_at": "2026-12-14T23:23:50Z",
+      "language": "ar",
+      "tags": [],
+      "stream_url": "https://kick.com/3mr",
+      "thumbnail": "https://web.kick.com/api/v1/channels/29513073/thumbnail.jpeg?height=720",
+      "profile_photo": "https://files.kick.com/images/user/30555929/profile_image/conversion/be0532d2-d280-44fa-b51f-156475152724-medium.webp"
+    },
+    {
+      "rank": 2,
+      "stream_id": "01a2795d-cc40-7da9-bc98-ebccfa796de5",
+      "title": "เมืองลุกเป็นไฟ !!",
+      "username": "lazenxd",
+      "broadcaster_name": "LAZENXD",
+      "viewers": 8761,
+      "started_at": "2026-12-15T11:02:00Z",
+      "language": "th",
+      "tags": [],
+      "stream_url": "https://kick.com/lazenxd",
+      "thumbnail": "https://web.kick.com/api/v1/channels/119089770/thumbnail.jpeg?height=720",
+      "profile_photo": "https://files.kick.com/images/user/120340753/profile_image/conversion/c1afbfb0-6dfe-4e4b-8de6-e3f48d5c4083-medium.webp"
+    },
+    {
+      "rank": 3,
+      "stream_id": "01a27900-6a00-79c2-992a-ee13453427de",
+      "title": "!MT | IAA | ابو عكفة",
+      "username": "majah92",
+      "broadcaster_name": "Majah92",
+      "viewers": 8126,
+      "started_at": "2026-12-15T09:20:00Z",
+      "language": "ar",
+      "tags": [],
+      "stream_url": "https://kick.com/majah92",
+      "thumbnail": "https://web.kick.com/api/v1/channels/5811840/thumbnail.jpeg?height=720",
+      "profile_photo": "https://files.kick.com/images/user/5904315/profile_image/conversion/0fcd35cb-5aa0-4577-b709-b971aa617083-medium.webp"
     }
   ],
   "_metadata": {
@@ -144,34 +172,58 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "is_live": false,
-  "username": "string",
-  "name": "string",
-  "message": "string",
-  "stream": {
-    "id": "1234567890",
-    "title": "string",
-    "game": "string",
-    "game_slug": "string",
-    "viewers": 0,
-    "started_at": "2026-01-01T12:00:00Z",
-    "language": "string",
-    "is_mature": false,
-    "stream_url": "https://example.com/...",
-    "embed_url": "https://example.com/...",
-    "thumbnail": "https://example.com/..."
-  },
-  "broadcaster": {
-    "id": "1234567890",
-    "username": "string",
-    "name": "string",
-    "profile_url": "https://example.com/...",
-    "profile_photo": "https://example.com/...",
-    "banner": "https://example.com/...",
-    "bio": "string",
-    "followers": 0,
-    "is_verified": false
-  },
+  "live_streams_tracked": 24,
+  "total_viewers_tracked": 283586,
+  "streams": [
+    {
+      "rank": 1,
+      "stream_id": "01a279ca-3628-7e60-9a2c-ad6bc1455c51",
+      "username": "korekore_ch",
+      "name": "korekore_ch",
+      "title": "【コレコレ】KICK闇ニュース！相談やSNSトラブル解決【ミラー、録画禁止】",
+      "game": "Just Chatting",
+      "game_slug": "just-chatting",
+      "viewers": 41524,
+      "started_at": "2026-12-15T13:00:25Z",
+      "language": "ja",
+      "tags": [],
+      "stream_url": "https://kick.com/korekore_ch",
+      "thumbnail": "https://web.kick.com/api/v1/channels/57035257/thumbnail.jpeg?height=720",
+      "profile_photo": "https://files.kick.com/images/user/58166499/profile_image/conversion/e0edc160-d87e-40aa-b0e6-555b08583d3e-medium.webp"
+    },
+    {
+      "rank": 2,
+      "stream_id": "01a279ab-d4d0-7212-b095-be2412057fa4",
+      "username": "absi",
+      "name": "Absi",
+      "title": "الى عجلون 🔥",
+      "game": "IRL",
+      "game_slug": "irl",
+      "viewers": 27055,
+      "started_at": "2026-12-15T12:27:14Z",
+      "language": "ar",
+      "tags": [],
+      "stream_url": "https://kick.com/absi",
+      "thumbnail": "https://web.kick.com/api/v1/channels/26869410/thumbnail.jpeg?height=720",
+      "profile_photo": "https://files.kick.com/images/user/27894320/profile_image/conversion/9220a82c-b079-4970-ab0e-9818108e2a5f-medium.webp"
+    },
+    {
+      "rank": 3,
+      "stream_id": "01a2736c-34e8-7bb7-9068-f0dbc062f354",
+      "username": "maherco",
+      "name": "Maherco",
+      "title": "مكملين معكم لنهاية السنة | سابثون🔥",
+      "game": "EA Sports FC 27",
+      "game_slug": "ea-sports-fc-27",
+      "viewers": 22769,
+      "started_at": "2026-12-14T07:20:01Z",
+      "language": "ar",
+      "tags": [],
+      "stream_url": "https://kick.com/maherco",
+      "thumbnail": "https://web.kick.com/api/v1/channels/11853347/thumbnail.jpeg?height=720",
+      "profile_photo": "https://files.kick.com/images/user/12616473/profile_image/conversion/57bd5508-12ed-4108-a2b4-337833ed1c8c-medium.webp"
+    }
+  ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -214,41 +266,40 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "id": "1234567890",
-  "username": "string",
-  "name": "string",
-  "profile_url": "https://example.com/...",
-  "profile_photo": "https://example.com/...",
-  "banner": "https://example.com/...",
-  "bio": "string",
-  "followers": 0,
-  "following": 0,
-  "is_verified": false,
+  "id": "668",
+  "username": "xqc",
+  "name": "xQc",
+  "profile_url": "https://kick.com/xqc",
+  "profile_photo": "https://files.kick.com/images/user/676/profile_image/conversion/931b4e8f-5445-427c-bd82-b473530390cc-fullsize.webp",
+  "banner": "https://files.kick.com/images/channel/668/banner_image/conversion/6fcf7418-df00-460b-9467-1fa95b8eb981-fullsize.jpg",
+  "bio": "THE BEST AT ABSOLUTELY EVERYTHING. THE JUICER. LEADER OF THE JUICERS.",
+  "followers": 1998420,
+  "following": null,
+  "is_verified": true,
   "is_banned": false,
-  "subscription_enabled": false,
-  "chatroom_id": 0,
+  "subscription_enabled": true,
+  "chatroom_id": 668,
   "is_live": false,
-  "stream": {
-    "id": "1234567890",
-    "title": "string",
-    "game": "string",
-    "game_slug": "string",
-    "viewers": 0,
-    "started_at": "2026-01-01T12:00:00Z",
-    "language": "string",
-    "is_mature": false,
-    "stream_url": "https://example.com/...",
-    "embed_url": "https://example.com/...",
-    "thumbnail": "https://example.com/..."
-  },
+  "stream": null,
   "social_links": [
     {
-      "platform": "string",
-      "url": "https://example.com/..."
+      "platform": "twitter",
+      "url": "https://twitter.com/xqc"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://instagram.com/xqcow1/"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://youtube.com/channel/UCmDTrq0LNgPodDOFZiSbsww"
     }
   ],
   "external_links": [
-    "string"
+    "https://twitter.com/xqc",
+    "https://instagram.com/xqcow1/",
+    "https://youtube.com/channel/UCmDTrq0LNgPodDOFZiSbsww",
+    "https://discord.gg/xqcow"
   ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
