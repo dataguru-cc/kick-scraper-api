@@ -46,7 +46,7 @@ Scrape top live channels, viewer counts, and tags for a specific category on Kic
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kick/category`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kick-category/
 - Documentation: https://dataguru.cc/documentation/kick-category/
 
@@ -149,7 +149,7 @@ Scrape live stream status, current viewer count, stream title, category, and pla
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kick/stream`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kick-stream/
 - Documentation: https://dataguru.cc/documentation/kick-stream/
 
@@ -243,7 +243,7 @@ Scrape Kick streamer profile including bio, follower count, verified badge, avat
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kick/profile`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kick-profile/
 - Documentation: https://dataguru.cc/documentation/kick-profile/
 
